@@ -1468,5 +1468,26 @@
     "phonetic": "Aami murgi raanna kori.",
     "french": "Je cuisine du poulet.",
     "sent_at": "2026-06-22T06:00:58.467Z"
+  },
+  {
+    "id": 211,
+    "bengali": "আমি পেঁয়াজ কাটি।",
+    "phonetic": "Aami peyaaj kaati.",
+    "french": "Je coupe un oignon.",
+    "sent_at": "2026-12-05T07:00:59.387Z"
+  },
+  {
+    "id": 212,
+    "bengali": "শিশুটি ঘুমাচ্ছে।",
+    "phonetic": "Shishuti ghumaachhe.",
+    "french": "Le bébé dort.",
+    "sent_at": "2026-12-05T07:00:59.387Z"
+  },
+  {
+    "id": 213,
+    "bengali": "আমি রাস্তা পার হই।",
+    "phonetic": "Aami raasta paar hoi.",
+    "french": "Je traverse la rue.",
+    "sent_at": "2026-12-05T07:00:59.387Z"
   }
 ]
