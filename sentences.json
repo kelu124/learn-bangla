@@ -1489,5 +1489,26 @@
     "phonetic": "Aami raasta paar hoi.",
     "french": "Je traverse la rue.",
     "sent_at": "2026-12-05T07:00:59.387Z"
+  },
+  {
+    "id": 214,
+    "bengali": "আমি আপেল খাই।",
+    "phonetic": "Aami aapel khaai.",
+    "french": "Je mange une pomme.",
+    "sent_at": "2026-12-06T07:01:00.400Z"
+  },
+  {
+    "id": 215,
+    "bengali": "ধন্যবাদ, আমি ভালো আছি।",
+    "phonetic": "Dhonnobaad, aami bhalo aachhi.",
+    "french": "Merci, je vais bien.",
+    "sent_at": "2026-12-06T07:01:00.400Z"
+  },
+  {
+    "id": 216,
+    "bengali": "আমি জল পান করি।",
+    "phonetic": "Aami jol paan kori.",
+    "french": "Je bois de l'eau.",
+    "sent_at": "2026-12-06T07:01:00.400Z"
   }
 ]
