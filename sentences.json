@@ -1531,5 +1531,26 @@
     "phonetic": "Aami paarke haante jaai.",
     "french": "Je vais me promener au parc.",
     "sent_at": "2026-12-20T15:47:44.680Z"
+  },
+  {
+    "id": 220,
+    "bengali": "এখন কটা বাজে?",
+    "phonetic": "Ekhon kota baaje?",
+    "french": "Quelle heure est-il ?",
+    "sent_at": "2026-12-21T07:00:37.930Z"
+  },
+  {
+    "id": 221,
+    "bengali": "আমি দুঃখিত।",
+    "phonetic": "Aami dukkhito.",
+    "french": "Je suis désolé.",
+    "sent_at": "2026-12-21T07:00:37.930Z"
+  },
+  {
+    "id": 222,
+    "bengali": "আস্তে বলুন।",
+    "phonetic": "Aaste bolun.",
+    "french": "Parlez lentement, s'il vous plaît.",
+    "sent_at": "2026-12-21T07:00:37.930Z"
   }
 ]
