@@ -1552,5 +1552,26 @@
     "phonetic": "Aaste bolun.",
     "french": "Parlez lentement, s'il vous plaît.",
     "sent_at": "2026-12-21T07:00:37.930Z"
+  },
+  {
+    "id": 223,
+    "bengali": "আপনার নাম কী?",
+    "phonetic": "Aapnaar naam ki?",
+    "french": "Comment vous appelez-vous ?",
+    "sent_at": "2026-12-22T07:00:44.541Z"
+  },
+  {
+    "id": 224,
+    "bengali": "এটার দাম কত?",
+    "phonetic": "Etaar daam koto?",
+    "french": "Combien ça coûte ?",
+    "sent_at": "2026-12-22T07:00:44.541Z"
+  },
+  {
+    "id": 225,
+    "bengali": "আমি ডিম ভাজি।",
+    "phonetic": "Aami dim bhaaji.",
+    "french": "Je fais cuire un œuf.",
+    "sent_at": "2026-12-22T07:00:44.541Z"
   }
 ]
