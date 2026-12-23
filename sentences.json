@@ -1573,5 +1573,26 @@
     "phonetic": "Aami dim bhaaji.",
     "french": "Je fais cuire un œuf.",
     "sent_at": "2026-12-22T07:00:44.541Z"
+  },
+  {
+    "id": 226,
+    "bengali": "আমি বুঝি না।",
+    "phonetic": "Aami bujhi na.",
+    "french": "Je ne comprends pas.",
+    "sent_at": "2026-12-23T07:00:59.849Z"
+  },
+  {
+    "id": 227,
+    "bengali": "বাথরুম কোথায়?",
+    "phonetic": "Baathrum kothaay?",
+    "french": "Où sont les toilettes ?",
+    "sent_at": "2026-12-23T07:00:59.849Z"
+  },
+  {
+    "id": 228,
+    "bengali": "আমার ছাতা লাগবে।",
+    "phonetic": "Aamaar chhaata laagbe.",
+    "french": "J'ai besoin d'un parapluie.",
+    "sent_at": "2026-12-23T07:00:59.849Z"
   }
 ]
