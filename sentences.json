@@ -1594,5 +1594,26 @@
     "phonetic": "Aamaar chhaata laagbe.",
     "french": "J'ai besoin d'un parapluie.",
     "sent_at": "2026-12-23T07:00:59.849Z"
+  },
+  {
+    "id": 229,
+    "bengali": "শুভ বড়দিন!",
+    "phonetic": "Shubho Boro-din!",
+    "french": "Joyeux Noël !",
+    "sent_at": "2026-12-24T07:00:17.963Z"
+  },
+  {
+    "id": 230,
+    "bengali": "আমি পরিবারের সাথে আছি।",
+    "phonetic": "Aami poribaarer shaathe aachhi.",
+    "french": "Je suis avec ma famille.",
+    "sent_at": "2026-12-24T07:00:17.963Z"
+  },
+  {
+    "id": 231,
+    "bengali": "এটা তোমার উপহার।",
+    "phonetic": "Eta tomaar upohaar.",
+    "french": "C'est ton cadeau.",
+    "sent_at": "2026-12-24T07:00:17.963Z"
   }
 ]
