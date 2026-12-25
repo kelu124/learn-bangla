@@ -1615,5 +1615,26 @@
     "phonetic": "Eta tomaar upohaar.",
     "french": "C'est ton cadeau.",
     "sent_at": "2026-12-24T07:00:17.963Z"
+  },
+  {
+    "id": 232,
+    "bengali": "আজ ছুটির দিন।",
+    "phonetic": "Aaj chhutir din.",
+    "french": "Aujourd'hui, c'est un jour férié.",
+    "sent_at": "2026-12-25T07:00:45.204Z"
+  },
+  {
+    "id": 233,
+    "bengali": "আমরা কেক খাই।",
+    "phonetic": "Aamra kek khaai.",
+    "french": "Nous mangeons du gâteau.",
+    "sent_at": "2026-12-25T07:00:45.204Z"
+  },
+  {
+    "id": 234,
+    "bengali": "আমরা একসাথে গান গাই।",
+    "phonetic": "Aamra ekshaathe gaan gaai.",
+    "french": "Nous chantons ensemble.",
+    "sent_at": "2026-12-25T07:00:45.204Z"
   }
 ]
