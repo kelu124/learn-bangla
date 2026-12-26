@@ -1636,5 +1636,26 @@
     "phonetic": "Aamra ekshaathe gaan gaai.",
     "french": "Nous chantons ensemble.",
     "sent_at": "2026-12-25T07:00:45.204Z"
+  },
+  {
+    "id": 235,
+    "bengali": "আমাকে সাহায্য করুন।",
+    "phonetic": "Aamaake shaahaajjo korun.",
+    "french": "Aidez-moi, s'il vous plaît.",
+    "sent_at": "2026-12-26T07:00:52.494Z"
+  },
+  {
+    "id": 236,
+    "bengali": "আমি সোয়েটার পরি।",
+    "phonetic": "Aami soyetaar pori.",
+    "french": "Je mets un pull.",
+    "sent_at": "2026-12-26T07:00:52.494Z"
+  },
+  {
+    "id": 237,
+    "bengali": "আমার কম্বল দরকার।",
+    "phonetic": "Aamaar kombol dorkaar.",
+    "french": "J'ai besoin d'une couverture.",
+    "sent_at": "2026-12-26T07:00:52.494Z"
   }
 ]
